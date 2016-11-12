@@ -1,6 +1,6 @@
 **To get this running on your local machine:**
 
-git clone https://github.com/Haikuch/phpbb_osm
+$git clone https://github.com/Haikuch/phpbb_osm
 
 $cd phpbb_osm/phpBB
 $composer install 
