@@ -14,3 +14,10 @@ $git ls-files --deleted -z | git update-index --assume-unchanged -z --stdin
 
 edit phpbb_osm/.gitignore if you want to commit changes on styles  
 /phpBB/styles/* --> #/phpBB/styles/*  
+
+Then you need to install the styles:  
+ACP/customize/install Styles
+
+And make them default:  
+ACP/general/Board settings/Board style  
+(better activate overwriting here)
