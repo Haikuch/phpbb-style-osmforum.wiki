@@ -1,4 +1,4 @@
-**To get this running on your local machine:**
+**To get this running on your local machine for developing:**
 
 $git clone https://github.com/Haikuch/phpbb_osm  
 
